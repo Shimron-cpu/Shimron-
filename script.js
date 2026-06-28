@@ -1,0 +1,1 @@
+const t="May your day be filled with happiness, laughter and success. Happy Birthday!";let i=0;function w(){if(i<t.length){msg.textContent+=t[i++];setTimeout(w,40)}};w();
